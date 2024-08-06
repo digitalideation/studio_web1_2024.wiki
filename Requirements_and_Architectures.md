@@ -50,15 +50,15 @@ Below you can find some reference architectures for your project. Depending on y
 
 
 ## CMS + frontend
-![Architecture variant 1](resources/arch1.png)
+![Architecture variant 1](assets/arch1.png)
 
 
 ## Relational database + backend + frontend
-![Architecture variant 21](resources/arch2.png)
+![Architecture variant 21](assets/arch2.png)
 
 
 ## NoSQL database + backend + frontend
-![Architecture variant 1](resources/arch3.png)
+![Architecture variant 1](assets/arch3.png)
 
 
 

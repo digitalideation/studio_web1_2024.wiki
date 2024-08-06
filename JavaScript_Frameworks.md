@@ -17,12 +17,12 @@
 Single-page applications (SPAs) load a single HTML file and dynamically load new content from the server. They avoid complete page loads after the initial load and can offer a smoother user experience (at the cost of a longer initial load). Typically they include some client-side logic to manage multiple views instead of loading new HTML pages. They also make it easier (compared to multi-page applications) to preserve state across multiple views.
 
 ## Multi-page application model
-![Multi-page application](resources/mpa.png)
+![Multi-page application](assets/mpa.png)
 
 
 
 ## Single-page application model
-![Single-page application](resources/spa.png)
+![Single-page application](assets/spa.png)
 
 
 ## Separation of content and layout

@@ -2,12 +2,12 @@
 ## Exercise
 Write at least five characteristics of good code on posts it. We will collect them in the class.
 
-![collection of post-its about clean code](resources/clean_code.jpg)
+![collection of post-its about clean code](assets/clean_code.jpg)
 
 ## Reading
 Have a look at the [clean code principles for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript) by Ryan McDermott. Pick one that we have not collected in the class and that you find important. Explain it to the class and why you find it important. Do you find one that you disagree with? If yes, present it and explain why.
 
-![Clean code tweet by Ryan McDermott](resources/mcdermott.png)
+![Clean code tweet by Ryan McDermott](assets/mcdermott.png)
 
 # Semantic versioning and conventional commit logs
 
@@ -31,7 +31,7 @@ What are good commit messages? [Conventional commits](https://www.conventionalco
 - Share knowledge
 - Increase collaboration
 
-![Code reviews](resources/wtfm.jpg)
+![Code reviews](assets/wtfm.jpg)
 
 ## Feature branch git workflow
 The [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) is a way for using git that aligns well with the practice of code reviews. Note that merge requests and pull requests are different terminology for the same thing on different platforms. Gitlab calls it merge requests and Github uses pull requests.
@@ -49,7 +49,7 @@ The [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-
   - The solution: Can you think of a better solution? In what way is your idea better? Simple, more efficient, ...?
   - Your language: Be friendly. You are commenting on someone else's effort
 
-![Code Reviews](resources/reviews.webp)
+![Code Reviews](assets/reviews.webp)
 
 Image Credit: [Geek and poke](https://geek-and-poke.com/)
 
