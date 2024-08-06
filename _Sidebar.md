@@ -1,5 +1,5 @@
 <a href="https://github.com/digitalideation/studio_webmobile1_2024/wiki">Projektbriefing</a><br/><br/>
-  <li><a href="https://github.com/digitalideation/studio_webmobile1_2024/wiki/API">APIs</a></li>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2024/wiki/APIs">APIs</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2024/wiki/Data">Datenquellen und -formate</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2024/wiki/Content_Management_Systems">Content Management Systems (CMS)</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2024/wiki/JavaScript_Frameworks">Single Page Applications und JavaScript Frameworks</a></li>
