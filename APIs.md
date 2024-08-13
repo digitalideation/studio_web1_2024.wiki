@@ -41,3 +41,4 @@ There are two main ways to use the Spotify API.
 # Resources
 - [Bearer token](https://swagger.io/docs/specification/authentication/bearer-authentication/)
 - [REST APIs](https://aws.amazon.com/what-is/restful-api/). Note that not all Web APIs are REST APIs.
+- [Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)

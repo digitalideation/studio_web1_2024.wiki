@@ -163,7 +163,7 @@ Remember that you can write websites without a JavaScript framework and not ever
   - [Text based, offical](https://vuejs.org/tutorial/#step-1)
   - [Text based, MDN](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks#vue_tutorials)
 
-- Create a simple application that displays the commutes of your team. You can find a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2023/tree/main/mapbox-solution).
+- Create a simple application that displays the commutes of your team. You can find a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2023/tree/main/vue-solution).
 
 # Sources / reading material
 1. [Single-Page Applications vs. Multi-Page Applications](https://web.dev/learn/pwa/architecture/)
