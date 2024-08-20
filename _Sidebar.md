@@ -8,6 +8,7 @@
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Requirements">Requirements</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Architectures">Architectures</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Clean_Code_and_Code_Reviews">Clean Code und Code Reviews</a></li>
+  <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Project_Setup">Project Setup for Designers</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Debugging">Debugging</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Unit_Testing">Unit and Component Testing</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/End_to_End_Testing">End-to-End Testing</a></li>
