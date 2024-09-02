@@ -1,4 +1,17 @@
 <a href="https://github.com/digitalideation/studio_web1_2024/wiki">Projektbriefing</a><br/><br/>
+  Inhalte Konzeption & Design
+  <li><a href="#">Inspirationsquellen</a></li>
+  <li><a href="#">Methoden und Tools zur Ideenfindung</a></li>
+  <li><a href="#">Prozess-Workflows in der Software-Entwicklung</a></li>
+  <li><a href="#">Webdesign Fundamentals 1/3: HTML & CSS Einführung für Designer*innen</a></li>
+  <li><a href="#">Webdesign Fundamentals 2/3: Responsive Design</a></li>
+  <li><a href="#">Webdesign Fundamentals 3/3: UX </a></li>
+  <li><a href="#">Design Vertiefung 1/4: Design Systems</a></li>
+  <li><a href="#">Design Vertiefung 2/4: Webtypografie</a></li>
+  <li><a href="#">Design Vertiefung 3/4: Usability, Accessibility</a></li>
+  <li><a href="#">Design Vertiefung 4/4: Dynamic & Motion Design</a></li>
+  <li><a href="#">Design Optimizations: Vue Code Structure for Designers</a></li>
+  <br/><br/>
   Informatik-Inhalte
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/APIs">APIs</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Content_Management_Systems">Content Management Systems (CMS)</a></li>
