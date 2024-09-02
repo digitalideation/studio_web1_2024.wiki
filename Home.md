@@ -7,6 +7,11 @@ In diesem Projekt entwickelt ihr eine Webapplikation, die auf einer von 3 vorgeg
 - **Nahrung:** [Swiss food composition database API](https://api.webapp.prod.blv.foodcase-services.com/BLV_WebApp_WS/)
 - **Künstliche Intelligenz:** [Google Gemini API](https://ai.google.dev/gemini-api/docs?hl=de)
 
+**Anwendungsbeispiele:**
+1. Eine Applikation, die die beliebtesten Songs und Alben aus verschiedenen Jahrzehnten präsentiert. Benutzer können durch die Musikhistorie reisen und erfahren, wie sich Musikstile im Laufe der Zeit entwickelt haben.
+2. Eine Plattform, die personalisierte Ernährungspläne basierend auf den Nährwertdaten der Swiss Food Composition Database anbietet. Nutzer könnten ihre Gesundheitsziele (z.B. Gewichtsverlust, Muskelaufbau, spezielle Diäten) eingeben, und die Plattform erstellt darauf basierend maßgeschneiderte Ernährungspläne.
+3. Eine App, die die Google Gemini API dazu verwendet, den emotionalen Ton und die Stimmung in Texten zu analysieren. Dies kann in Bereichen wie Kundendienst, Social Media Monitoring und Marktanalysen eingesetzt werden, um die Stimmung von Kundenbewertungen, Tweets oder Support-Anfragen zu verstehen.
+
 Euer Ziel ist es, eine kreative und funktionale Lösung zu entwickeln, die Daten aus der gewählten API konsumiert und einen erkennbaren Mehrwert für die Nutzer bietet. Ihr werdet Ideen entwickeln, daraus ein Konzept und Designs erarbeiten und in einer Webapplikation umsetzen.
 
 Teil des Auftrags ist, dass ihr auf Basis einer der oben beschriebenen APIs eure eigene Fragestellung erarbeitet. In dieser Teiloffenheit liegt eine Vorbereitung auf die Bachelorarbeit, bei der ihr ein selbstdefiniertes Projekt verfolgt.
