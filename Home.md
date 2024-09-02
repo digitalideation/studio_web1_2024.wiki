@@ -59,3 +59,5 @@ Die Termine sind der Agenda zu entnehmen.
 
 ### Abschlusspräsentation
 Präsentiert eure Applikation vor der Gruppe. Erläutert die Idee, das Konzept und den Prozess der Umsetzung. Geht dabei auch auf die Herausforderungen ein, die ihr während des Projekts gemeistert habt.
+
+[10 Tipps für eine gute Projektpräsentation](https://drive.google.com/file/d/1Glkbn_-wL5VpXZGHiUP44z7F0TyVLmRz/view) von Andres
