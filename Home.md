@@ -2,11 +2,16 @@
 
 ## Projektbeschreibung
 
-In diesem Projekt entwickelt ihr eine Webapplikation, die auf einer von 3 vorgegebenen APIs basiert. Euer Ziel ist es, eine kreative und funktionale Lösung zu entwickeln, die Daten aus der gewählten API konsumiert und einen erkennbaren Mehrwert für die Nutzer bietet. Ihr werdet Ideen entwickeln, daraus ein Konzept und Designs erarbeiten und in einer Webapplikation umsetzen.
+In diesem Projekt entwickelt ihr eine Webapplikation, die auf einer von 3 vorgegebenen APIs zu je einem Hauptthema basiert:
+- **Musik:** [Spotify API](https://developer.spotify.com/documentation/web-api)
+- **Nahrung:** [Swiss food composition database API](https://api.webapp.prod.blv.foodcase-services.com/BLV_WebApp_WS/)
+- **Künstliche Intelligenz:** [Google Gemini API](https://ai.google.dev/gemini-api/docs?hl=de)
 
-Teil des Auftrags ist, dass ihr eure eigene Fragestellung erarbeitet. In dieser Teiloffenheit liegt eine Vorbereitung auf die Bachelorarbeit, bei der ihr ein selbstdefiniertes Projekt verfolgt.
+Euer Ziel ist es, eine kreative und funktionale Lösung zu entwickeln, die Daten aus der gewählten API konsumiert und einen erkennbaren Mehrwert für die Nutzer bietet. Ihr werdet Ideen entwickeln, daraus ein Konzept und Designs erarbeiten und in einer Webapplikation umsetzen.
 
-Wir bieten euch eine Systematisierung an, anhand der ihr euer eigenes Konzept positionieren könnt:
+Teil des Auftrags ist, dass ihr auf Basis einer der oben beschriebenen APIs eure eigene Fragestellung erarbeitet. In dieser Teiloffenheit liegt eine Vorbereitung auf die Bachelorarbeit, bei der ihr ein selbstdefiniertes Projekt verfolgt.
+
+Folgende Systematisierung kann helfen, euer eigenes Konzept zu positionieren:
 - **Raum:** Lokal – Global – Fiktiv
 - **Sichtweise:** Subjektbezogen (vom Individuum her gedacht) – Gesellschaftsbezogen (von der Gesellschaft her gedacht)
 - **Daten:** primär quantitativ – primär qualitativ – quantitativ und qualitativ
@@ -22,6 +27,14 @@ Entwicklung einer innovativen Idee, die auf den gegebenen APIs basiert und dabei
 ### Konzeption
 Erstellung eines inhaltlichen und funktionalen Konzepts, das die inhaltliche Idee (Thema, Fragestellung, Zielgruppe, Story etc.), die Kernfunktionalitäten sowie die Benutzerführung der Webapplikation beschreibt (technisches Konzept, Architektur, Technologien etc.).
 
+Bestandteile Dokumentation:
+
+- Projekttitel (Arbeitstitel, Fragestellung, 250-300 Wörter zur Idee, Was wollt ihr machen? Was interessiert euch daran? Wo verortet ihr das Projekt?)
+- Inhalte, Story, Datensätze
+- visuelle Referenzen, Skizzen, Tests mit API,
+- Projektarchitektur mit Diagramm
+- Requirementsanalyse (User Stories, FR, NFR)
+
 ### Design
 Entwicklung von Designvorlagen, bestehend aus einem vollständigen Styleguide, einer Komponentenbibliothek und aller relevanten Views.
 
@@ -30,9 +43,9 @@ Implementierung der Webapplikation auf Basis des erstellten Konzepts und des Des
 
 ### Präsentationen
 Ihr präsentiert euren Prozess in drei Phasen: 
-- Konzeptpräsentation nach Abschluss der Konzeptphase
-- Zwischenpräsentation während der Umsetzung
-- Abschlusspräsentation nach Abschluss des Projekts
+- **Konzeptpräsentation** nach Abschluss der Konzeptphase
+- **Zwischenpräsentation** während der Umsetzung
+- **Abschlusspräsentation** nach Abschluss des Projekts
 
 Die Termine sind der Agenda zu entnehmen.
 
