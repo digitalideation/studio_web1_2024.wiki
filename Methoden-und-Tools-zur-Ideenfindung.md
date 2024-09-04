@@ -1,0 +1,18 @@
+Innovativen Produkten und Services liegt in aller Regel eine Idee zugrunde, die aus einem Bedürfnis heraus entsteht. Im digitalen Kontext geht es häufig darum, Prozesse und/oder Anwendungen zu optimieren, effizienter zu gestalten oder gar erst erlebbar zu machen.
+
+Der Ideenfindungs-Prozess stellt dabei bekanntlich eine der grössten Herausforderungen dar. Kreativität und Imagination sind schwer fassbare, individuelle Prozesse und es ist kaum möglich, diese zu steuern oder zu «beherrschen». Dennoch gibt es Ansätze, die Ideenfindung zu strukturieren um im Idealfall kreatives Potenzial anzuregen und ein breites Spektrum an Ideen zu generieren.
+
+Ein von [Itonics](https://www.itonics-innovation.de/) veröffentlichter [Beitrag](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden) (Lena Kirchberger, Sep. 2023) fasst 10 gängige Methoden zusammen, welche mehr Effizienz in der Findung von Ideen versprechen:
+
+1. [Brainstorming](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#1.-brainstorming)
+2. [Umgekehrtes Brainstorming / Headstand](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#2.-umgekehrtes-brainstorming--headstand)
+3. [Brainwriting](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#3.-brainwriting)
+4. [Six Thinking Hats](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#4.-six-thinking-hats)
+5. [Crazy 8](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#5.-crazy-8)
+6. [SCAMPER](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#6.-scamper)
+7. [Broadcast Search](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#7.-broadcast-search)
+8. [Crowdsourcing](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#8.-crowdsourcing)
+9. [Pyramid Search](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#9.-pyramid-search)
+10. [Ideenkampagnen](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#10.-ideenkampagnen)
+
+Als weitere, immer leistungsfähigere ergo relevantere Methode kann (und soll m.A.) auch Künstliche Intelligenz genutzt werden. Die Modelle von Tools wie ChatGPT und anderen KI Chatbots werden immer besser und liefern erstaunliche Ergebnisse im generieren von Inhalten ab.
