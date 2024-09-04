@@ -2,7 +2,7 @@ Innovativen Produkten und Services liegt in aller Regel eine Idee zugrunde, die 
 
 Der Ideenfindungs-Prozess stellt dabei bekanntlich eine der grössten Herausforderungen dar. Kreativität und Imagination sind schwer fassbare, individuelle Prozesse und es ist kaum möglich, diese zu steuern oder zu «beherrschen». Dennoch gibt es Ansätze, die Ideenfindung zu strukturieren um im Idealfall kreatives Potenzial anzuregen und ein breites Spektrum an Ideen zu generieren.
 
-### Methodische Modelle:
+### Methodische Modelle
 
 Ein von [Itonics](https://www.itonics-innovation.de/) veröffentlichter [Beitrag](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden) (Lena Kirchberger, Sep. 2023) fasst 10 gängige Methoden zusammen, welche mehr Effizienz in der Findung von Ideen versprechen:
 
