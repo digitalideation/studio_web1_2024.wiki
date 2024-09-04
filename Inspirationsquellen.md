@@ -1,5 +1,3 @@
-## Inspirierende Webanwendungen
-
 Eine Liste interessanter Apps im Netz zur Inspiration:
 
 --
