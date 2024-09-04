@@ -2,6 +2,8 @@ Innovativen Produkten und Services liegt in aller Regel eine Idee zugrunde, die 
 
 Der Ideenfindungs-Prozess stellt dabei bekanntlich eine der grössten Herausforderungen dar. Kreativität und Imagination sind schwer fassbare, individuelle Prozesse und es ist kaum möglich, diese zu steuern oder zu «beherrschen». Dennoch gibt es Ansätze, die Ideenfindung zu strukturieren um im Idealfall kreatives Potenzial anzuregen und ein breites Spektrum an Ideen zu generieren.
 
+### Methodische Beispiele:
+
 Ein von [Itonics](https://www.itonics-innovation.de/) veröffentlichter [Beitrag](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden) (Lena Kirchberger, Sep. 2023) fasst 10 gängige Methoden zusammen, welche mehr Effizienz in der Findung von Ideen versprechen:
 
 1. [Brainstorming](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#1.-brainstorming)
@@ -15,6 +17,21 @@ Ein von [Itonics](https://www.itonics-innovation.de/) veröffentlichter [Beitrag
 9. [Pyramid Search](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#9.-pyramid-search)
 10. [Ideenkampagnen](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#10.-ideenkampagnen)
 
-Als weitere, zunehmend leistungsfähige und zugängliche Methode ist auch die künstliche Intelligenz relevant. Die Sprach-Modelle von Tools wie [ChatGPT](https://chatgpt.com/) (**G**enerative **P**re-trained **T**ransformer) und anderen generativen KI Chatbots werden immer besser und liefern erstaunliche Ergebnisse im generieren von Inhalten ab. Somit stellen diese eine brauchbare Alternative insbesondere für Inspirationszwecke dar.
+### Künstliche Intelligenz (engl. Artificial Intelligence)
 
-Im Umgang mit KI sollte aber nie der Aspekt vergessen werden, dass es letztlich maschinell generierte Inhalte sind, die ein gewisses Mass an Vorsicht bedingen. Die Tools spucken nicht selten auch Fehler, verdrehte Tatsachen oder schlichte Unwahrheiten aus und bringen demnach immer auch einen nicht zu unterschätzenden Aufwand für Prüfungen, Kontrollen und Berichtigungen mit sich.
+Als weitere, zunehmend leistungsfähige und zugängliche Methode ist auch die künstliche Intelligenz relevant. Die Sprach-Modelle von Tools wie [ChatGPT](https://chatgpt.com/) (**G**enerative **P**re-trained **T**ransformer) und anderen generativen KI Chatbots werden immer umfangreicher und liefern erstaunliche Ergebnisse im generieren von Inhalten ab. Sie stellen damit eine potente Alternative insbesondere für Inspirationszwecke dar.
+
+Im Umgang mit KI sollte aber nie der Aspekt vergessen werden, dass es letztlich maschinell generierte Inhalte sind, die eine kritische Auseinandersetzung verlangen. Die Tools spucken nicht selten auch Fehler, verdrehte Tatsachen oder schlichte Unwahrheiten aus und bringen demnach immer auch einen nicht zu unterschätzenden Aufwand für Prüfungen, Kontrollen und Berichtigungen mit sich.
+
+### Ideen bewerten / auswählen
+
+Mit der Generierung und Sammlung möglichst vieler Ideen kommt es unweigerlich auch dazu, diese zu bewerten und zu priorisieren. Warum das wichtig ist, erklärt Lena Kirchberger ebenfalls im oben aufgeführten Beitrag auf schlüssige Art und Weise:
+
+1. **Ressourcenmanagement:** Zeit, Geld und Arbeitskraft sind endliche Ressourcen. Indem Sie nur die vielversprechendsten Ideen auswählen, stellen Sie sicher, dass diese Ressourcen effizient genutzt werden.
+2. **Risikominimierung:** Nicht jede Idee, auch wenn sie noch so brillant erscheint, wird in der Realität zum Erfolg führen. Eine sorgfältige Bewertung hilft Ihnen, mögliche Fallstricke und kostspielige Fehler zu vermeiden.
+3. **Gezielte Strategie:** Wenn Sie sich auf die besten Ideen konzentrieren, können Sie klare Ziele und Richtungen festlegen, was es den Teams erleichtert, sich aufeinander abzustimmen und voranzukommen.
+4. **Höhere Erfolgschancen:** Durch die Bewertung und Verfeinerung Ihrer Konzepte werfen Sie nicht einfach blindlings mit Dartpfeilen, sondern zielen auf das Bullseye.
+
+Quelle:<br/>
+Blog-Beitrag von Lena Kirchberger, Itonics<br/>
+[10 effektive Methoden zur Ideenfindung um Innovation zu fördern](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden)
