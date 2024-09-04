@@ -15,4 +15,6 @@ Ein von [Itonics](https://www.itonics-innovation.de/) veröffentlichter [Beitrag
 9. [Pyramid Search](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#9.-pyramid-search)
 10. [Ideenkampagnen](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden#10.-ideenkampagnen)
 
-Als weitere, immer leistungsfähigere ergo relevantere Methode kann (und soll m.A.) auch Künstliche Intelligenz genutzt werden. Die Modelle von Tools wie ChatGPT und anderen KI Chatbots werden immer besser und liefern erstaunliche Ergebnisse im generieren von Inhalten ab.
+Als weitere, zunehmend leistungsfähige und zugängliche Methode ist auch die künstliche Intelligenz relevant. Die Sprach-Modelle von Tools wie [ChatGPT](https://chatgpt.com/) (**G**enerative **P**re-trained **T**ransformer) und anderen generativen KI Chatbots werden immer besser und liefern erstaunliche Ergebnisse im generieren von Inhalten ab. Somit stellen diese eine brauchbare Alternative insbesondere für Inspirationszwecke dar.
+
+Im Umgang mit KI sollte aber nie der Aspekt vergessen werden, dass es letztlich maschinell generierte Inhalte sind, die ein gewisses Mass an Vorsicht bedingen. Die Tools spucken nicht selten auch Fehler, verdrehte Tatsachen oder schlichte Unwahrheiten aus und bringen demnach immer auch einen nicht zu unterschätzenden Aufwand für Prüfungen, Kontrollen und Berichtigungen mit sich.
