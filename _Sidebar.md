@@ -1,7 +1,7 @@
 <a href="https://github.com/digitalideation/studio_web1_2024/wiki">Projektbriefing</a><br/><br/>
   Inhalte Konzeption & Design
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Inspirationsquellen">Inspirationsquellen</a></li>
-  <li><a href="#">Methoden und Tools zur Ideenfindung</a></li>
+  <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Methoden-und-Tools-zur-Ideenfindung">Methoden und Tools zur Ideenfindung</a></li>
   <li><a href="#">Prozess-Workflows in der Software-Entwicklung</a></li>
   <li><a href="#">Webdesign Fundamentals 1/3: HTML & CSS Einführung für Designer*innen</a></li>
   <li><a href="#">Webdesign Fundamentals 2/3: Responsive Design</a></li>
