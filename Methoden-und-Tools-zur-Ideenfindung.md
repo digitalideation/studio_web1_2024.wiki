@@ -27,10 +27,10 @@ Im Umgang mit KI sollte aber nie der Aspekt vergessen werden, dass es letztlich 
 
 Mit der Generierung und Sammlung möglichst vieler Ideen kommt es unweigerlich auch dazu, diese zu bewerten und zu priorisieren. Warum das wichtig ist, erklärt Lena Kirchberger ebenfalls im oben aufgeführten Beitrag auf schlüssige Art und Weise:
 
-1. **Ressourcenmanagement:** Zeit, Geld und Arbeitskraft sind endliche Ressourcen. Indem Sie nur die vielversprechendsten Ideen auswählen, stellen Sie sicher, dass diese Ressourcen effizient genutzt werden.
-2. **Risikominimierung:** Nicht jede Idee, auch wenn sie noch so brillant erscheint, wird in der Realität zum Erfolg führen. Eine sorgfältige Bewertung hilft Ihnen, mögliche Fallstricke und kostspielige Fehler zu vermeiden.
-3. **Gezielte Strategie:** Wenn Sie sich auf die besten Ideen konzentrieren, können Sie klare Ziele und Richtungen festlegen, was es den Teams erleichtert, sich aufeinander abzustimmen und voranzukommen.
-4. **Höhere Erfolgschancen:** Durch die Bewertung und Verfeinerung Ihrer Konzepte werfen Sie nicht einfach blindlings mit Dartpfeilen, sondern zielen auf das Bullseye.
+1. **Ressourcenmanagement:** Zeit, Geld und Arbeitskraft sind endliche Ressourcen. Indem nur die vielversprechendsten Ideen ausgewählt werden, wird sichergestellt, dass diese Ressourcen effizient genutzt werden.
+2. **Risikominimierung:** Nicht jede Idee, auch wenn sie noch so brillant erscheint, wird in der Realität zum Erfolg führen. Eine sorgfältige Bewertung hilft, mögliche Fallstricke und kostspielige Fehler zu vermeiden.
+3. **Gezielte Strategie:** Durch eine Konzentration auf die besten Ideen, können klare Ziele und Richtungen festgelegt werden, was die Umsetzung erleichtert.
+4. **Höhere Erfolgschancen:** Durch die Bewertung und Verfeinerung von Konzepten wird nicht einfach blindlings mit Dartpfeilen geworfen, sondern auf das Bullseye gezielt.
 
 Quelle:<br/>
 Blog-Beitrag von Lena Kirchberger, Itonics<br/>
