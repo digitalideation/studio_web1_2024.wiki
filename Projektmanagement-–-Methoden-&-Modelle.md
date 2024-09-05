@@ -8,17 +8,19 @@ Während der Planung und Konzeption von Projekten zahlt es sich aus, sich frühz
 - Projektkomplexität
 - Zeitrahmen
 - Individuelle Bedürfnisse/Präferenzen der Projektleitung
+
 Was für ein Projekt funktioniert kann für ein anderes völlig ungeeignet sein. Diese individuellen Unterschiede erfordern maßgeschneiderte Ansätze im Projektmanagement. Eine Einheitslösung ist kaum in der Lage den spezifischen Anforderungen und Herausforderungen jedes Projekts gerecht zu werden.
 
 ## Projektmanagement-Modell im Vergleich
 
 ### Wasserfallmethode (Waterfall model)
 Ursprünglich für die Bau- und Produktionsindustrie entwickelt (um 1970 von Winston W. Royce beschrieben), handelt es sich bei der Wasserfallmethode um das wohl traditionellste Modell in der Softwareentwicklung. Es ist ein lineares, nicht iteratives Projektmanagement-Modell, bei dem die Phasen eines Projekts nacheinander durchlaufen werden. Jede Phase muss abgeschlossen sein, bevor die nächste beginnt. Typischerweise umfasst es 5 Phasen: 
-- Anforderungsanalyse
-- Design
-- Implementierung
-- Testen
-- Auslieferung und Wartung
+- **Requirements:** Anforderungsanalyse und -spezifikation resultiert im Lastenheft
+- **Design:** Systemdesign und -spezifikation resultiert in der Softwarearchitektur
+- **Implementation:** Programmierung und Modultests resultiert in der eigentlichen Software
+- **Verification:**  Integrations- und Systemtest
+- **Maintenance:** Auslieferung, Einsatz und Softwarewartung
+
 Das Modell eignet sich besonders für Projekte mit klaren Anforderungen, da es wenig Spielraum für Änderungen bietet. Ein Rücksprung in vorherige Phasen ist schwierig und kostspielig, daher liegt der Fokus auf gründlicher Planung und Dokumentation.
 
 ### Agile
@@ -30,4 +32,5 @@ Die Prinzipien des agilen Prozesses umfassen:
 - Funktionierende Software vor umfassender Dokumentation
 - Zusammenarbeit mit dem Kunden vor Vertragsverhandlungen
 - Reagieren auf Veränderungen vor dem starren Befolgen eines Plans
+
 Beliebte agile Methoden sind **Scrum** und **Kanban**, die Transparenz, Anpassungsfähigkeit und Kundenzufriedenheit in den Mittelpunkt stellen.
