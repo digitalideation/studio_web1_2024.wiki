@@ -33,4 +33,4 @@ Die Prinzipien des agilen Prozesses umfassen:
 - Zusammenarbeit mit dem Kunden vor Vertragsverhandlungen
 - Reagieren auf Veränderungen vor dem starren Befolgen eines Plans
 
-Beliebte agile Methoden sind **Scrum** und **Kanban**, die Transparenz, Anpassungsfähigkeit und Kundenzufriedenheit in den Mittelpunkt stellen.
+Beliebte agile Anwendungsmethoden sind **Scrum** und **Kanban**, die Transparenz, Anpassungsfähigkeit und Kundenzufriedenheit in den Mittelpunkt stellen.
