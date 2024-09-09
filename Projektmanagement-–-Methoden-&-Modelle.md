@@ -33,4 +33,14 @@ Die Prinzipien des agilen Prozesses umfassen:
 - Zusammenarbeit mit dem Kunden vor Vertragsverhandlungen
 - Reagieren auf Veränderungen vor dem starren Befolgen eines Plans
 
-Beliebte agile Anwendungsmethoden sind **Scrum** und **Kanban**, die Transparenz, Anpassungsfähigkeit und Kundenzufriedenheit in den Mittelpunkt stellen.
+Diese Leitsätze wurden im Februar 2001 zusammen mit 12 agilen Prinzipien in Form des «agilen Manifestos» [**Manifesto for Agile Software Development**](https://agilemanifesto.org/) formuliert und von diversen namhaften Vertretern der Branche unterzeichnet.
+
+Zu den bekanntesten agilen Frameworks zählen:
+
+
+
+## Quellen
+- **[Agile Softwareentwicklung](https://de.wikipedia.org/wiki/Agile_Softwareentwicklung)** (Wikipedia, Juli 2024)
+- **[What is Agile Project Management?](https://www.forbes.com/advisor/business/what-is-agile-project-management/)** (Forbes Advisor, Lee Davis, Mai 2024)
+- **[Die 6 besten Methoden für die Softwareentwicklung](https://blog.planview.com/de/top-6-software-development-methodologies/)** (PlanView Blog, Brook Appelbaum, März 2015
+- **[Die 10 meistgenutzten Projektmanagement-Methoden im Überblick](https://zenkit.com/de/blog/10-meistgenutzte-projektmanagement-methoden-im-ueberblick/)** (Zenkit Blog, Januar 2024)
