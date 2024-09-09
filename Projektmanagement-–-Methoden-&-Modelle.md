@@ -60,8 +60,16 @@ Damit Scrum-Teams dies umsetzen können, finden sich alle Projektbeteiligten zu 
 - **Entwickler-Team:** Projektteam (bspw. Entwickler und Designer), das an der Durchführung des Projekts beteiligt ist und Aufgaben übernimmt
 - **Scrum Master:** Vermittelt und unterstützt das Entwickler-Team und trägt die Verantwortung dafür, dass die Scrum-Methode korrekt umgesetzt wird. Zudem vermittelt er zwischen Entwickler-Team und Product Owner. Aber Achtung: Der Scrum-Master nimmt keine klassische Chef-Rolle ein. Er bestimmt also nicht, wer welche Aufgabe zu erledigen hat.
 
+### Kanban
+Kanban oder auch kamban kommt aus dem Japanischen und bedeutet Anschlagtafel. Es entstand aus dem Produktionssystem des Autoherstellers Toyota, welches besonders kundenorientiert arbeitete und damit den Vorläufer des modernen Kanban-Systems schuf. Das Ziel von Toyotas Planungssystem war es, für ihre Kunden einen Mehrwert zu schaffen, ohne dabei größere Kosten zu verursachen. Sie strebten damit auch die Minimierung von Verschwendung an, ohne jedoch die Produktivität zu verringern.
+
+![Simple Kanban Board](https://static.kanbantool.com/seo-landing-page/kanban-method/a-simple-kanban-board.png)
+
+Kanban soll dabei helfen, die Zusammenarbeit von Teams zu verbessern, indem Arbeitsprozesse visualisiert werden. Dadurch lassen diese sich verwalten und deren Effizienz und Qualität können gesteigert werden.
+
 ## Quellen
 - [Agile Softwareentwicklung](https://de.wikipedia.org/wiki/Agile_Softwareentwicklung) (Wikipedia, Juli 2024)
 - [What is Agile Project Management?](https://www.forbes.com/advisor/business/what-is-agile-project-management/) (Forbes Advisor, Lee Davis, Mai 2024)
 - [Die 6 besten Methoden für die Softwareentwicklung](https://blog.planview.com/de/top-6-software-development-methodologies/) (PlanView Blog, Brook Appelbaum, März 2015
 - [Die 10 meistgenutzten Projektmanagement-Methoden im Überblick](https://zenkit.com/de/blog/10-meistgenutzte-projektmanagement-methoden-im-ueberblick/) (Zenkit Blog, Januar 2024)
+- [StudySmarterApp – Kanban-Verfahren](https://app.studysmarter.de/studyset/9700807/summary/62247949)(
