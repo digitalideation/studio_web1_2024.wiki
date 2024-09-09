@@ -62,7 +62,7 @@ Die Termine sind der Agenda zu entnehmen.
 
 ### Ideenfindung und Konzeption
 - Brainstormt mögliche Anwendungen, die auf den gewählten APIs basieren.
-- Definiert die Zielgruppe, den Nutzen und die Hauptfunktionen eurer Anwendung
+- Definiert die Zielgruppe, den Nutzen und die Hauptfunktionen eurer Anwendung (User-Stories)
 - Erstellt ein Konzeptdokument, das die Idee, die API-Integration, die Benutzerführung und die technische Architektur beschreibt
 - Entwickelt erste Prototypen oder Mockups der Benutzeroberfläche, um eure Ideen visuell zu testen und zu verfeinern.
 
