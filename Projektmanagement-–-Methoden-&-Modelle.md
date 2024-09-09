@@ -67,9 +67,18 @@ Kanban oder auch kamban kommt aus dem Japanischen und bedeutet Anschlagtafel. Es
 
 Kanban soll dabei helfen, die Zusammenarbeit von Teams zu verbessern, indem Arbeitsprozesse visualisiert werden. Dadurch lassen diese sich verwalten und deren Effizienz und Qualität können gesteigert werden.
 
+**Zusammengefasst stützt sich Kanban auf sechs Säulen:**
+
+- Beim Kanban-Verfahren steht die **Visualisierung** von Arbeitsprozessen im Vordergrund, wobei selbst kleinste Arbeitsschritte und deren Fortschritt im Prozess visuell dargestellt werden können.
+- **Begrenzung** trifft hier insbesondere auf die maximale Anzahl an Aufträgen pro Spalte zu, um das Board nicht zu überladen. Um den Arbeitsablauf zudem so effizient wie nur möglich zu gestalten, darf erst dann eine neue Aufgabe von links nehmen, wenn zuvor eine andere Aufgabe erledigt wurde. 
+- Während des Prozesses ist es notwendig, das Kanban-Board zu beobachten und zu **verwalten.** In kritischen Situationen muss die Lösung von Konflikten priorisiert werden.
+- Durch festgelegte Regelungen werden Arbeitsabläufe klarer und transparenter für das Team. Dazu gehören etwa Deadlines und Zuständigkeiten von Aufgaben. Diese **Regulierungen** müssen für alle Beteiligten sichtbar und nachvollziehbar sein, um sie optimal umsetzen zu können.
+- **Feedback** ist ein notwendiger Bestandteil von Arbeitsabläufen und eine Voraussetzung für deren Verbesserung, weshalb regelmäßige Besprechungen des Kanban-Boards notwendig sind.
+- Im Rahmen der Kanban-Methode sollte eine **kontinuierliche Verbesserung** (genannt Kaizen, aus dem Japanischen für «Gute Verbesserung») anzustreben.
+
 ## Quellen
 - [Agile Softwareentwicklung](https://de.wikipedia.org/wiki/Agile_Softwareentwicklung) (Wikipedia, Juli 2024)
 - [What is Agile Project Management?](https://www.forbes.com/advisor/business/what-is-agile-project-management/) (Forbes Advisor, Lee Davis, Mai 2024)
 - [Die 6 besten Methoden für die Softwareentwicklung](https://blog.planview.com/de/top-6-software-development-methodologies/) (PlanView Blog, Brook Appelbaum, März 2015
 - [Die 10 meistgenutzten Projektmanagement-Methoden im Überblick](https://zenkit.com/de/blog/10-meistgenutzte-projektmanagement-methoden-im-ueberblick/) (Zenkit Blog, Januar 2024)
-- [StudySmarterApp – Kanban-Verfahren](https://app.studysmarter.de/studyset/9700807/summary/62247949)(
+- [StudySmarterApp – Kanban-Verfahren](https://app.studysmarter.de/studyset/9700807/summary/62247949)(setzt Registrierung voraus)
