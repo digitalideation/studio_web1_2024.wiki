@@ -11,9 +11,7 @@ Während der Planung und Konzeption von Projekten zahlt es sich aus, sich frühz
 
 Was für ein Projekt funktioniert kann für ein anderes völlig ungeeignet sein. Diese individuellen Unterschiede erfordern maßgeschneiderte Ansätze im Projektmanagement. Eine Einheitslösung ist kaum in der Lage den spezifischen Anforderungen und Herausforderungen jedes Projekts gerecht zu werden.
 
-## Projektmanagement-Modell im Vergleich
-
-### Wasserfallmethode (Waterfall model)
+## Wasserfallmethode (Waterfall model)
 Ursprünglich für die Bau- und Produktionsindustrie entwickelt (um 1970 von Winston W. Royce beschrieben), handelt es sich bei der Wasserfallmethode um das wohl traditionellste Modell in der Softwareentwicklung. Es ist ein lineares, nicht iteratives Projektmanagement-Modell, bei dem die Phasen eines Projekts nacheinander durchlaufen werden. Jede Phase muss abgeschlossen sein, bevor die nächste beginnt. Typischerweise umfasst es 5 Phasen: 
 - **Requirements:** Anforderungsanalyse und -spezifikation resultiert im Lastenheft
 - **Design:** Systemdesign und -spezifikation resultiert in der Softwarearchitektur
@@ -23,7 +21,7 @@ Ursprünglich für die Bau- und Produktionsindustrie entwickelt (um 1970 von Win
 
 Das Modell eignet sich besonders für Projekte mit klaren Anforderungen, da es wenig Spielraum für Änderungen bietet. Ein Rücksprung in vorherige Phasen ist schwierig und kostspielig, daher liegt der Fokus auf gründlicher Planung und Dokumentation.
 
-### Agile
+## Agile
 Der agile Softwareentwicklungsprozess ist eine flexible und iterative Vorgehensweise zur Softwareentwicklung. Er konzentriert sich auf die kontinuierliche Zusammenarbeit zwischen Entwicklern und Kunden sowie auf die schnelle Bereitstellung funktionierender Software. Der Prozess ist in kurze Entwicklungszyklen, sogenannte Sprints (meist 1-4 Wochen), unterteilt. Am Ende jedes Sprints wird ein lauffähiges Software-Produktinkrement geliefert, das Feedback vom Kunden erhält. Dieses Feedback wird in den nächsten Sprint integriert, um das Produkt schrittweise zu verbessern.
 
 Die Prinzipien des agilen Prozesses umfassen:
