@@ -33,14 +33,37 @@ Die Prinzipien des agilen Prozesses umfassen:
 - Zusammenarbeit mit dem Kunden vor Vertragsverhandlungen
 - Reagieren auf Veränderungen vor dem starren Befolgen eines Plans
 
-Diese Leitsätze wurden im Februar 2001 zusammen mit 12 agilen Prinzipien in Form des «agilen Manifestos» [**Manifesto for Agile Software Development**](https://agilemanifesto.org/) formuliert und von diversen namhaften Vertretern der Branche unterzeichnet.
+Diese Leitsätze wurden im Februar 2001 zusammen mit 12 agilen Prinzipien in Form des «agilen Manifestos» [Manifesto for Agile Software Development](https://agilemanifesto.org/) formuliert und von diversen namhaften Vertretern der Branche unterzeichnet.
 
 Zu den bekanntesten agilen Frameworks zählen:
+- [Scrum](https://www.scrum.org/learning-series/what-is-scrum/)
+- [Extreme Programming](https://de.wikipedia.org/wiki/Extreme_Programming) (XP)
+- [Kanban](https://de.wikipedia.org/wiki/Kanban_(Entwicklung))
+- [Scrumban](https://de.wikipedia.org/wiki/Scrumban)
+- [DSDM](https://de.wikipedia.org/wiki/DSDM)
+- [Feature Driven Development](https://de.wikipedia.org/wiki/Feature_Driven_Development) (FDD)
+- [Adaptive Software Development](https://de.wikipedia.org/wiki/Adaptive_Software_Development) (ASD)
+- [Crystal](https://de.wikipedia.org/wiki/Crystal_Family)
+- [Lean Startup](https://de.wikipedia.org/wiki/Lean_Startup)
 
+Gemäss dem [17th State of Agile Report](https://stateofagile.com/#ufh-c-7027494-state-of-agile) ist Scrum das populärste Modell unter Teams mit agilem Workflow (63%).
 
+### Scrum
+
+![Scrum Diagram](https://scrumorg-website-prod.s3.amazonaws.com/drupal/inline-images/2023-09/scrum-framework-9.29.23.png)
+
+Scrum beruht auf der Auffassung, dass umfangreiche Projekte zu komplex sind, um Sie im Voraus präzise planen zu können. Der Großteil der möglichen Risiken und Anforderungen ist also zu Beginn des Projekts noch unklar. Dieser Tatsache soll das Aufstellen und Besprechen von Zwischenergebnissen entgegenwirken.
+
+Zu Beginn des Projekts legt Scrum einen langfristigen Plan **(Product Backlog)** fest. Anders als bei klassischen Wasserfall-Methoden, wird dieser Plan während der Durchführung des Projekts regelmäßig angepasst und optimiert. Dem Projekt zugehörige Aufgaben und Handlungen werden in sich wiederholenden Abläufen **(Sprints)** umgesetzt. Jeder Sprint hat das Ziel, ein funktionierendes Zwischenprodukt präsentieren zu können.
+
+Damit Scrum-Teams dies umsetzen können, finden sich alle Projektbeteiligten zu Beginn des Tages in Daily Scrums zusammen, um Aufgaben, Probleme und Fortschritte zu besprechen. Die Scrum Projektmanagement-Methode legt die folgenden Rollen innerhalb eines Teams fest:
+
+- **Product Owner:** Produktexperte, der die Stakeholder des Projekts repräsentiert und die Meinung und Wünsche des Kunden vertritt
+- **Entwickler-Team:** Projektteam (bspw. Entwickler und Designer), das an der Durchführung des Projekts beteiligt ist und Aufgaben übernimmt
+- **Scrum Master:** Vermittelt und unterstützt das Entwickler-Team und trägt die Verantwortung dafür, dass die Scrum-Methode korrekt umgesetzt wird. Zudem vermittelt er zwischen Entwickler-Team und Product Owner. Aber Achtung: Der Scrum-Master nimmt keine klassische Chef-Rolle ein. Er bestimmt also nicht, wer welche Aufgabe zu erledigen hat.
 
 ## Quellen
-- **[Agile Softwareentwicklung](https://de.wikipedia.org/wiki/Agile_Softwareentwicklung)** (Wikipedia, Juli 2024)
-- **[What is Agile Project Management?](https://www.forbes.com/advisor/business/what-is-agile-project-management/)** (Forbes Advisor, Lee Davis, Mai 2024)
-- **[Die 6 besten Methoden für die Softwareentwicklung](https://blog.planview.com/de/top-6-software-development-methodologies/)** (PlanView Blog, Brook Appelbaum, März 2015
-- **[Die 10 meistgenutzten Projektmanagement-Methoden im Überblick](https://zenkit.com/de/blog/10-meistgenutzte-projektmanagement-methoden-im-ueberblick/)** (Zenkit Blog, Januar 2024)
+- [Agile Softwareentwicklung](https://de.wikipedia.org/wiki/Agile_Softwareentwicklung) (Wikipedia, Juli 2024)
+- [What is Agile Project Management?](https://www.forbes.com/advisor/business/what-is-agile-project-management/) (Forbes Advisor, Lee Davis, Mai 2024)
+- [Die 6 besten Methoden für die Softwareentwicklung](https://blog.planview.com/de/top-6-software-development-methodologies/) (PlanView Blog, Brook Appelbaum, März 2015
+- [Die 10 meistgenutzten Projektmanagement-Methoden im Überblick](https://zenkit.com/de/blog/10-meistgenutzte-projektmanagement-methoden-im-ueberblick/) (Zenkit Blog, Januar 2024)
