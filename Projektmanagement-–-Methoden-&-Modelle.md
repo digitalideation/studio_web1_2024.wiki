@@ -44,7 +44,7 @@ Zu den bekanntesten agilen Frameworks zählen:
 - [Crystal](https://de.wikipedia.org/wiki/Crystal_Family)
 - [Lean Startup](https://de.wikipedia.org/wiki/Lean_Startup)
 
-Gemäss dem [17th State of Agile Report](https://stateofagile.com/#ufh-c-7027494-state-of-agile) ist Scrum das populärste Modell unter Teams mit agilem Workflow (63%).
+Gemäss dem [17th State of Agile Report](https://stateofagile.com/#ufh-c-7027494-state-of-agile) ist Scrum das populärste Modell unter Teams mit agilem Workflow (63%). Ebenfalls oft verwendet wird Kanban oder eine Mischung aus beiden (Scrumban).
 
 ### Scrum
 
