@@ -31,12 +31,10 @@ Es ist undenkbar, für alle erdenklichen Devices und Ausgabeformate verschiedene
 ### Referenzwerte
 Das Format im Webdesign ist flexibel. Wir wissen dennoch zwei wichtige Aspekte.
 
-**Die flexible Breite**
-
+**Die flexible Breite**<br>
 Die Breite wird durch den jeweiligen Device definiert. Da wir nicht alle Device-breiten kennen, müssen wir auf die Breite mit prozentualen Proportionen reagieren. Die Breite ist der dominante Teil, die Höhe reagiert auf die Breite und verdrängt den Inhalt nach unten.
 
-**Die flexible Höhe**
-
+**Die flexible Höhe**<br>
 Die Höhe wird durch den Inhalt sowie die gegebene Breite definiert. Webseiten bauen auf unserer Lese-Logik auf. Statt zu blättern wird alles untereinander gereiht oder dann weiter verlinkt.
 
 ![Flexible Breite und Höhe](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f089d1d1c76663b8f0bac_Format-Identita%CC%88t.svg)
@@ -49,13 +47,26 @@ Da wir die Flussbreite nicht kennen, müssen wir in proportionalen Verhältnisse
 
 Ein Element nimmt sich 0-100 % des Platzes, in dem es eingebettet ist. Wichtig dabei zu merken ist Folgendes: Es ist wie beim Parent-Child Prinzip.
 
-**Parent basiert:** Der Parent ist dabei das Ganze und darin sind die Child-Elemente, die sich ihren Platz nehmen. Nicht immer ist der «Parent», also die 100 % klar ersichtlich.
+**Parent basiert:**<br>
+Der Parent ist dabei das Ganze und darin sind die Child-Elemente, die sich ihren Platz nehmen. Nicht immer ist der «Parent», also die 100 % klar ersichtlich.
 
-**Layout basierter Wert:** In den meisten Fällen ist der Prozentwert in der Abhängigkeit der HTML-Verschachtelung. Also ein Layout basierter Wert.
+**Layout basierter Wert:**<br>
+In den meisten Fällen ist der Prozentwert in der Abhängigkeit der HTML-Verschachtelung. Also ein Layout basierter Wert.
 
 Er kann aber auch durchaus eine Schriftgrösse oder eine andere Abhängigkeit sein.
 
-### View-Width (`vw`) und View-Height (`vh`)
+## Relative Elemente
+
+In CSS stehen uns diverse Optionen als Grundlage für unsere relationale Gestaltung zur Verfügung:
+- [Relation zum Browserfenster](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#viewport-width-vw-und-viewport-height-vh)
+- [Relation zur (Standard-)Schriftgrösse](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#relation-zur-schriftgr%C3%B6sse-emrem)
+- [Minimale und maximale Werte](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#mindestgr%C3%B6sse-und-maximumgr%C3%B6sse)
+- Relation zur Bildschirmgrösse
+- Rastersysteme (Grids)
+
+--
+
+### Viewport-Width (`vw`) und Viewport-Height (`vh`)
 
 ![Viewport](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5f5fd38e2dfd344dbb07f08f_vw-vh-wert.svg)
 
@@ -63,13 +74,57 @@ Damit sich der Wert vom Layout basiertem Prozent unterscheidet, wird die Prozent
 
 Insbesondere der `vw`-Wert (dominante Breite) ist spannend fürs responsive Design, da er dramatisch auf die Grössenunterschiede des Viewports reagiert. Zu merken ist auch, dass alle relativen Werte an unzähligen Stellen eingefügt werden können. z. B. `10vw` als Höhenabstand zwischen zwei Elementen.
 
+--
+
 ### Relation zur Schriftgrösse (`em`/`rem`)
 
-Die Werte `em` und `rem` (root em) sind ebenfalls relative Werte und beziehen sich auf die definierte Schriftgrösse (`font-size`) des Eltern-Elements (`em`) bzw. der im Root (`html`) definierten Standard Schriftgrösse (`rem`)
+Die Werte `em` und `rem` (Root-`em`) sind ebenfalls relative Werte und beziehen sich auf die definierte Schriftgrösse (`font-size`) des Eltern-Elements (`em`) bzw. der im Root (`html`) definierten Standard Schriftgrösse (`rem`):
 
 ![fontsize-relation](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5f5fda3d2dfd3456180c4101_em-wert.svg)
 
 Der `em`-Wert kann und soll nicht nur als Schriftgrösse herhalten. So kann die Schriftgrösse als Referenz auch für Abstände (z.B. Margin und Paddings), Distanzen von relativ positionierten Elementen oder anderen Layout bedingten Abhängigkeiten mit der Schriftgrösse genutzt werden.
+
+Der Root-`em` behält immer die HTML-Font-Size (Default 16px) als Standard-Wert und somit kann sein Wert nicht vererbt werden. Die Font-Size des HTML/Body kann aber sehr wohl auf verschiedenen Media-Queries unterschiedlich gross sein.
+
+`em`-/`rem`-Werte sind sinnvoll, da sie ihre Grösse proportional zu ihrer Basis verändern. Stellt man also die Basis um (z.B. bei Media Queries oder via Browsereinstellung), verändern sich die Grössen proportional zur Basis mit.
+
+--
+
+### Mindestgrösse und Maximumgrösse
+
+Je nach Viewport brauchten Elemente mehr oder weniger Raum. Damit man auf diese Layout-Bedürfnisse eingehen kann, kann man eine Mindestgrösse oder Maxmimumgrösse für ein Element definieren.
+
+![MinMax](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5f5fe25efe0dbd37eaa44e2c_min-max-wert.svg)
+
+**Beispiele**:
+
+**Mindesthöhe:**<br>
+Wenn auf Desktop der Inhalt kleiner als das gewünschte Layout, aber auf Mobile der Gleiche Inhalt grösser als der Viewport wird, ist braucht man die responsive Höhen Angaben. Min-Height. z.B. `min-height: 100vh`.
+
+**‍Maxmiale Breite:**<br>
+Möchte man, das gewisse Layouts oder Bilder nicht überdimensional gross haben, wenn man das Layout auf einem 5K Bildschirm anschauen würde, so kann man das Layout mit einer maximalen Breite versehen. Dabei dürfen Layout-Teile kleiner sein, aber nie grösser. z.B. `max-width: 1920px`.
+
+--
+
+### Media Queries
+Mittels Media Queries können wir einem Element (Class) verschiedene Zustände (Values und Features) pro Medium (Device, Screen, Print) zusprechen.
+
+Je nach Design ändern sich die Verhältnisse pro Device. Mit den Media Queries definiert man CSS-Properties für die neuen Verhältnisse.
+
+Beispiel
+@media only screen and (max-width: 500px)
+
+Dies immer nur dann, wenn das Design nicht mehr stimmt.
+
+--
+
+### Fractions (`fr`)
+
+Dieser relative Wert ist für die Display-Setting «Grid» vorgesehen. So lassen sich Einheiten einfach bilden, Pro Zeile eines Grids werden die Fractions gezählt und dies ergibt das Ganze (100%).
+
+‍![Fractions](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5f5fdc2b244a078bcbf04ddf_fractions-wert.svg)
+
+Für Designer ist es eine schlaue Art, Layouts zu beschreiben, auch wenn nicht alles mit einem «Grid» umgesetzt wird. Es erspart genaues berechnen von Verhältnissen und ermöglicht es rascher und gleichzeitig präziser ein Layout zu vermessen.
 
 ## Quellen:
 - [Web Design Essentials](https://www.webdesign-essentials.ch/) (Boris Périsset, ehrenamtliches Web-Projekt)
