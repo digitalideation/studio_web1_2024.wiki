@@ -61,7 +61,7 @@ In CSS stehen uns diverse Optionen als Grundlage für unsere relationale Gestalt
 - [Relation zur (Standard-)Schriftgrösse](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#relation-zur-schriftgr%C3%B6sse-emrem)
 - [Minimale und maximale Werte](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#mindestgr%C3%B6sse-und-maximumgr%C3%B6sse)
 - [Relation zur Bildschirmgrösse (Media Queries)](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#media-queries)
-- Rastersysteme (Grids)
+- [Rastersysteme (Grids)](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#grids)
 
 --
 
@@ -128,6 +128,7 @@ Dazu kommen die Features zu den jeweiligen Values. Diese spezifizieren ein Mediu
 Im CSS können beliebig viele Media Queries definiert werden.
 
 --
+
 ### Breakpoints
 
 ![Breakpoints](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f0915860f3e7dba72da07_breakpoints.svg)
@@ -135,6 +136,30 @@ Im CSS können beliebig viele Media Queries definiert werden.
 Um die unterschiedlichen Grids oder Layouts anzuwenden, wird der Punkt für die Media Queries definiert. Dieser Punkt heisst Breakpoint und richtet sich nach dem Design. Dennoch wird er meist nach der dazu passenden Devicegrösse benannt.
 
 **Aber nochmals. Das Design definiert den Breakpoint. Nicht das Device.**
+
+
+--
+
+### Grids
+
+![Grids](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f092b860f3e7e5172da09_grid.svg)
+
+Grids sind Satzspiegel die sich repetieren. Ein Raster (Webstandard war ein 12er-Raster für Desktop) welches sich auf die jeweilige Screengrössen herunterbricht.
+
+Zwölf, weil dies eine gut teilbare Zahl ist und somit eine grosse Vielzahl an Satzspiegeln auf kleineren Devices eröffnet.
+
+**Layout-Relevanz:**<br>
+Grids sowie Satzspiegel werden erst wirklich relevant, wenn die Komplexität des Inhaltes dies erfordert. Man kann durchaus einfachere Webseiten ohne Satzspiegel gestalten und je nach Situation ein Layout definieren. Grids können in einem Team aber helfen, die Gestaltungskonventionen anzuwenden, was die Konsistenz einer Seite erhöht.
+
+**Vokabular:**
+
+**«Column»** für die vertikalen Spalten.
+
+**«Row»** für die horizontalen Spalten (nicht oben abgebildet)
+
+**«Gutter»** für den Abstand zwischen den Spalten.
+
+**«Offset»** für den Startpunkt des Rasters
 
 --
 
