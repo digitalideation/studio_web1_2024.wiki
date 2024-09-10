@@ -20,9 +20,9 @@ Die Aussage, dass heute sämtliche Inhalte im Web auf allen verfügbaren Geräte
 
 In den meisten Fällen aber müssen wir uns aus Gründen der User Experience (UX) vom Gedanken an fixe Formate lösen und versuchen, das Design an unsere Inhalte auszurichten und diese als dynamisches, fluides Element zu betrachten, welches es darzustellen und interpretierbar zu machen gilt.
 
-## Wie?
-
 ![1 HTML-File für alle Devices](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f082f1d1c7681498f0b9a_Responsive-Design.svg)
+
+## Wie?
 
 ### 1 HTML-File für alle Devices
 
