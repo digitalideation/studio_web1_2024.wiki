@@ -1,3 +1,6 @@
+Anmerkung zum Inhalt:<br>
+Das vorliegende Kapitel stammt zu wesentlichen Teilen der Website [Webdesign Essentials](https://www.webdesign-essentials.ch/) von Boris Périsset und wurde vom Autor freundlicherweise zur Verfügung gestellt.
+
 ## Einleitung
 
 Was bis vor einigen Jahren noch als «Feature» angesehen werden konnte, ist heute in den meisten Fällen eine Selbstverständlichkeit geworden. Ist eine Website auf einem Smartphone nicht oder nur umständlich bedienbar, löst das im besten Fall ein Stirnrunzeln aus oder sie wird, vermutlich die Regel, schleunigst wieder geschlossen und nach einer Alternative gesucht. 
@@ -7,7 +10,7 @@ Responsive Design im Zusammenhang mit der Gestaltung von Inhalten im Webkontext 
 
 > ### Wir müssen lernen, den Inhalt mit unseren Designangaben in Wasser zu verwandeln. So kann der Inhalt in beliebige Gefässe fliessen und sieht immer gut aus.
 
-_Boris Périsset_ [Webdesign Essentials](https://www.webdesign-essentials.ch/)
+_Boris Périsset_
 
 ## Warum?
 
