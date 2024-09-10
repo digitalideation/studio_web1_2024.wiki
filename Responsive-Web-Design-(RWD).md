@@ -2,21 +2,16 @@
 
 Was bis vor einigen Jahren noch als «Feature» angesehen werden konnte, ist heute in den meisten Fällen eine Selbstverständlichkeit geworden. Ist eine Website auf einem Smartphone nicht oder nur umständlich bedienbar, löst das im besten Fall ein Stirnrunzeln aus oder sie wird, vermutlich die Regel, schleunigst wieder geschlossen und nach einer Alternative gesucht. 
 
-Responsive Design im Zusammenhang mit der Gestaltung von Inhalten im Webkontext ist weit mehr als eine «Anpassung» von Layouts und Stylings auf unterschiedliche Ausgabeformate. Viel mehr geht es dabei darum, den Umgang mit der Formatlosigkeit zu erlernen. Oder um es mit den Worten von Boris Périsset auszudrücken:
+Responsive Design im Zusammenhang mit der Gestaltung von Inhalten im Webkontext ist weit mehr als eine «Anpassung» von Layouts und Stylings auf unterschiedliche Ausgabeformate. Viel mehr geht es dabei darum, den Umgang mit der Formatlosigkeit zu erlernen. 
 
---
 
 > ### Wir müssen lernen, den Inhalt mit unseren Designangaben in Wasser zu verwandeln. So kann der Inhalt in beliebige Gefässe fliessen und sieht immer gut aus.
 
-Boris Périsset, [Webdesign Essentials](https://www.webdesign-essentials.ch/)
-
---
-
-[![be-water-my-friend](https://github.com/user-attachments/assets/dcb1780a-b9c2-4acc-b735-b0074fe46182)](https://youtu.be/cJMwBwFj5nQ?si=Zncqn_iDlJCzy99Q)
+_Boris Périsset_ [Webdesign Essentials](https://www.webdesign-essentials.ch/)
 
 ## Warum?
 
-Die Aussage, dass heute sämtliche Inhalte im Web auf allen verfügbaren Geräten zugänglich sein soll, wäre zu kurz gegriffen. In erster Linie geht es darum zu verstehen, an wen wir unser Produkt richten bzw., wer unsere Benutzer sind, was diese im Sinn haben und wie wir ihren Bedürfnissen und Erwartungen gerecht werden können. Dabei kommt es in der Praxis durchaus vor, dass für gewisse Applikationen kaum Zugriffe von einem Smartphone oder Tablet aus zu erwarten sind. Umgekehrt gibt es wiederum solche, die sich insbesondere an kleine, mobile Ausgabegeräte fokussieren. 
+Die Aussage, dass heute sämtliche Inhalte im Web auf allen verfügbaren Geräten zugänglich sein soll, wäre zu kurz gegriffen. **In erster Linie geht es darum zu verstehen, an wen wir unser Produkt richten bzw., wer unsere Benutzer sind, was diese im Sinn haben und wie wir ihren Bedürfnissen und Erwartungen gerecht werden können.** Dabei kommt es in der Praxis durchaus vor, dass für gewisse Applikationen kaum Zugriffe von einem Smartphone oder Tablet aus zu erwarten sind. Umgekehrt gibt es wiederum solche, die sich insbesondere an kleine, mobile Ausgabegeräte fokussieren. 
 
 In den meisten Fällen aber müssen wir uns aus Gründen der User Experience (UX) vom Gedanken an fixe Formate lösen und versuchen, das Design an unsere Inhalte auszurichten und diese als dynamisches, fluides Element zu betrachten, welches es darzustellen und interpretierbar zu machen gilt.
 
@@ -28,6 +23,8 @@ In den meisten Fällen aber müssen wir uns aus Gründen der User Experience (UX
 
 Es ist undenkbar, für alle erdenklichen Devices und Ausgabeformate verschiedene Versionen der Code-Base anzulegen. Nicht nur in finanzieller Hinsicht sondern auch aus Gründen des Unterhalts. Die definierte HTML-Struktur (HTML-DOM) soll sich auf allen Devices durchziehen. Ändert die HTML-Struktur, muss dies mit CSS-Grid oder Javascript überbrückt werden.
 
+--
+
 ### Referenzwerte
 Das Format im Webdesign ist flexibel. Wir wissen dennoch zwei wichtige Aspekte.
 
@@ -38,6 +35,8 @@ Die Breite wird durch den jeweiligen Device definiert. Da wir nicht alle Device-
 Die Höhe wird durch den Inhalt sowie die gegebene Breite definiert. Webseiten bauen auf unserer Lese-Logik auf. Statt zu blättern wird alles untereinander gereiht oder dann weiter verlinkt.
 
 ![Flexible Breite und Höhe](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f089d1d1c76663b8f0bac_Format-Identita%CC%88t.svg)
+
+--
 
 ### Prozentuale Verhältnisse
 Da wir die Flussbreite nicht kennen, müssen wir in proportionalen Verhältnissen denken statt in fixen Grössen. Relative Werte sind das A und O für eine responsive Designlogik und werden meist in einer prozentualen Form wieder gegeben. Entweder von Null bis Hundert oder dann von Null bis Eins (mit Kommas).
@@ -61,7 +60,7 @@ In CSS stehen uns diverse Optionen als Grundlage für unsere relationale Gestalt
 - [Relation zum Browserfenster](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#viewport-width-vw-und-viewport-height-vh)
 - [Relation zur (Standard-)Schriftgrösse](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#relation-zur-schriftgr%C3%B6sse-emrem)
 - [Minimale und maximale Werte](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#mindestgr%C3%B6sse-und-maximumgr%C3%B6sse)
-- Relation zur Bildschirmgrösse
+- [Relation zur Bildschirmgrösse (Media Queries)](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#media-queries)
 - Rastersysteme (Grids)
 
 --
@@ -111,10 +110,31 @@ Mittels Media Queries können wir einem Element (Class) verschiedene Zustände (
 
 Je nach Design ändern sich die Verhältnisse pro Device. Mit den Media Queries definiert man CSS-Properties für die neuen Verhältnisse.
 
-Beispiel
-@media only screen and (max-width: 500px)
+**Beispiel**<br>
+`@media only screen and (max-width: 600px) {`<br>
+  `column {`<br>
+    `width: 50%;`<br>
+  `}`<br>
+`}`
 
-Dies immer nur dann, wenn das Design nicht mehr stimmt.
+![Media Queries](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f08e90e78fc007d7c13b7_media-queries.svg)
+
+Dies immer nur dann, wenn das Styling und/oder das Layout sich verändern soll.
+
+Es gibt verschiedene Media-Types (Medien Typen) die angesprochen werden können. Standardmässig werden alle angesprochen, aber man kann zwischen print, screen und speech als «Media Type Values» unterscheiden.
+
+Dazu kommen die Features zu den jeweiligen Values. Diese spezifizieren ein Medium (Media Type) noch genauer. Also z. B. die Breite eines Device oder die Orientierung (Portrait, Landscape) oder das Seitenverhältnis, die Bildschirmauflösung etc.
+
+Im CSS können beliebig viele Media Queries definiert werden.
+
+--
+### Breakpoints
+
+![Breakpoints](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f0915860f3e7dba72da07_breakpoints.svg)
+
+Um die unterschiedlichen Grids oder Layouts anzuwenden, wird der Punkt für die Media Queries definiert. Dieser Punkt heisst Breakpoint und richtet sich nach dem Design. Dennoch wird er meist nach der dazu passenden Devicegrösse benannt.
+
+**Aber nochmals. Das Design definiert den Breakpoint. Nicht das Device.**
 
 --
 
@@ -129,3 +149,4 @@ Für Designer ist es eine schlaue Art, Layouts zu beschreiben, auch wenn nicht a
 ## Quellen:
 - [Web Design Essentials](https://www.webdesign-essentials.ch/) (Boris Périsset, ehrenamtliches Web-Projekt)
 - [The fundamentals of responsive web design](https://99designs.com/blog/tips/responsive-web-design-key-tips-and-approaches/) (Tristan Le Breton, 99designs Blog)
+- [W3 Schools – Media Queries (Media Rules)](https://www.w3schools.com/cssref/css3_pr_mediaquery.asp)
