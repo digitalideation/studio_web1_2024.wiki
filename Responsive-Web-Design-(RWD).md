@@ -52,10 +52,7 @@ Da wir die Flussbreite nicht kennen, müssen wir in proportionalen Verhältnisse
 Ein Element nimmt sich 0-100 % des Platzes, in dem es eingebettet ist. Wichtig dabei zu merken ist Folgendes: Es ist wie beim Parent-Child Prinzip.
 
 **Parent basiert:**<br>
-Der Parent ist dabei das Ganze und darin sind die Child-Elemente, die sich ihren Platz nehmen. Nicht immer ist der «Parent», also die 100 % klar ersichtlich.
-
-**Layout basierter Wert:**<br>
-In den meisten Fällen ist der Prozentwert in der Abhängigkeit der HTML-Verschachtelung. Also ein Layout basierter Wert.
+Der Parent ist dabei das Ganze und darin sind die Child-Elemente, die sich ihren Platz nehmen. Nicht immer ist der «Parent», also die 100% klar ersichtlich. In den meisten Fällen ist der Prozentwert in der Abhängigkeit der HTML-Verschachtelung. Also ein Layout basierter Wert.
 
 Er kann aber auch durchaus eine Schriftgrösse oder eine andere Abhängigkeit sein.
 
