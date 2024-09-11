@@ -7,8 +7,9 @@ Was bis vor einigen Jahren noch als «Feature» angesehen werden konnte, ist heu
 
 Responsive Design im Zusammenhang mit der Gestaltung von Inhalten im Webkontext ist weit mehr als eine «Anpassung» von Layouts und Stylings auf unterschiedliche Ausgabeformate. Viel mehr geht es dabei darum, den Umgang mit der Formatlosigkeit zu erlernen. 
 
-
 > ### Wir müssen lernen, den Inhalt mit unseren Designangaben in Wasser zu verwandeln. So kann der Inhalt in beliebige Gefässe fliessen und sieht immer gut aus.
+
+![Be water my friend](https://i0.wp.com/conorneill.com/wp-content/uploads/2011/02/pablo-24.png?resize=825%2C413&ssl=1)
 
 ## Warum?
 
