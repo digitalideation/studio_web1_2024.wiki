@@ -1,5 +1,5 @@
-Anmerkung zum Inhalt:<br>
-Die Bilder und Texte im vorliegende Kapitel stammen zu wesentlichen Teilen aus der Website [Webdesign Essentials](https://www.webdesign-essentials.ch/) von Boris Périsset und wurden vom Autoren freundlicherweise zur Verfügung gestellt.
+_**Anmerkung zum Inhalt:<br>**_
+_Die Bilder und Texte im vorliegende Kapitel stammen zu wesentlichen Teilen aus der Website [Webdesign Essentials](https://www.webdesign-essentials.ch/) von Boris Périsset und wurden vom Autoren freundlicherweise zur Verfügung gestellt._
 
 ## Einleitung
 
