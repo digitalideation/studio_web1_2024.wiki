@@ -44,7 +44,7 @@ Die Höhe wird durch den Inhalt sowie die gegebene Breite definiert. Webseiten b
 --
 
 ### Prozentuale Verhältnisse
-Da wir die Flussbreite nicht kennen, müssen wir in proportionalen Verhältnissen denken statt in fixen Grössen. Relative Werte sind das A und O für eine responsive Designlogik und werden meist in einer prozentualen Form wieder gegeben. Entweder von Null bis Hundert oder dann von Null bis Eins (mit Kommas).
+Da wir die Flussbreite nicht kennen, müssen wir in proportionalen Verhältnissen denken statt in fixen Grössen. Relative Werte werden meist in einer prozentualen Form wieder gegeben. Entweder von Null bis Hundert oder dann von Null bis Eins (mit Kommas).
 
 ![Prozentuale Werte 1](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5f5fd55483240a4e76227f3f_prozent-wert.svg)
 ![Prozentuale Werte 2](https://cdn.prod.website-files.com/5a33efbe8f4b940001466e6d/5c6f08ca0151457cbfbc64cd_responsive.svg)
@@ -61,7 +61,7 @@ Er kann aber auch durchaus eine Schriftgrösse oder eine andere Abhängigkeit se
 
 ## Relative Elemente
 
-In CSS stehen uns diverse Optionen als Grundlage für unsere relationale Gestaltung zur Verfügung:
+Relative Werte sind das A und O für eine responsive Designlogik. In CSS stehen uns diverse Optionen als Grundlage für unsere relationale Gestaltung zur Verfügung:
 - [Relation zum Browserfenster](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#viewport-width-vw-und-viewport-height-vh)
 - [Relation zur (Standard-)Schriftgrösse](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#relation-zur-schriftgr%C3%B6sse-emrem)
 - [Minimale und maximale Werte](https://github.com/digitalideation/studio_web1_2024/wiki/Responsive-Web-Design-%28RWD%29/_edit#mindestgr%C3%B6sse-und-maximumgr%C3%B6sse)
