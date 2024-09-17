@@ -21,7 +21,7 @@ Ein von [Itonics](https://www.itonics-innovation.de/) veröffentlichter [Beitrag
 
 Als weitere, zunehmend leistungsfähige und zugängliche Methode ist auch die künstliche Intelligenz relevant. Die Sprach-Modelle von Tools wie [ChatGPT](https://chatgpt.com/) (**G**enerative **P**re-trained **T**ransformer) und anderen generativen KI Chatbots werden immer umfangreicher und liefern erstaunliche Ergebnisse im generieren von Inhalten ab. Sie stellen damit eine potente Alternative insbesondere für Inspirationszwecke dar.
 
-Im Umgang mit KI sollte aber nie der Aspekt vergessen werden, dass es letztlich maschinell generierte Inhalte sind, die eine kritische Auseinandersetzung verlangen. Die Tools spucken nicht selten auch Fehler, verdrehte Tatsachen oder schlichte Unwahrheiten aus und bringen demnach immer auch einen nicht zu unterschätzenden Aufwand für Prüfungen, Kontrollen und Berichtigungen mit sich.
+Im Umgang mit KI sollte aber nie der Aspekt vergessen werden, dass es letztlich maschinell generierte Inhalte sind, die eine kritische Auseinandersetzung verlangen. Die Tools spucken nicht selten auch Fehler, verdrehte Tatsachen oder schlichte Unwahrheiten aus und bringen demnach immer auch einen nicht zu unterschätzenden Aufwand für Prüfungen, Kontrollen und Berichtigungen mit sich. Zudem sind schlüssige Quellenangaben schwierig bis unmöglich, was deren Verwendung für wissenschaftliche Arbeiten ausschliesst.
 
 ## Ideen bewerten / auswählen
 
