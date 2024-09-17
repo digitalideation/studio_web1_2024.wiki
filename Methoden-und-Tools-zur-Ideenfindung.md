@@ -33,4 +33,5 @@ Mit der Generierung und Sammlung möglichst vieler Ideen kommt es unweigerlich a
 4. **Höhere Erfolgschancen:** Durch die Bewertung und Verfeinerung von Konzepten wird nicht einfach blindlings mit Dartpfeilen geworfen, sondern auf das Bullseye gezielt.
 
 ## Quellen
-[10 effektive Methoden zur Ideenfindung um Innovation zu fördern](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden) (Itonics Blog, Lena Kirchberger, September 2023)
+- [10 effektive Methoden zur Ideenfindung um Innovation zu fördern](https://www.itonics-innovation.de/blog/effektive-ideenfindungs-methoden) (Itonics Blog, Lena Kirchberger, September 2023)
+- [Continue, Pivot or Put It Down](https://pudding.cool/process/pivot-continue-down/) (The Pudding’s process to go from idea to data story, Amber Thomas, August 2020)
