@@ -50,6 +50,10 @@ Web basiertes Textspiel, Internet-Phänomen, fast 5 Milliarden Aufrufe innerhalb
 
 **Diverse**
 
+**[The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2023/us/2023-year-in-graphics.html?searchResultPosition=5)**
+
+By The New York Times, 2023
+
 **[Information is Beautiful Awards](https://www.informationisbeautifulawards.com/)**
 
 Ausgezeichnete Visualisierungsprojekte aus aller Welt
