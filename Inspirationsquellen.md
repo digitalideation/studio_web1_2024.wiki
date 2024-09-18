@@ -45,3 +45,16 @@ Kunstprojekt/Soziales Experiment, 2017.
 **[Wordle](https://www.nytimes.com/games/wordle/index.html)**, Josh Wardle
 
 Web basiertes Textspiel, Internet-Phänomen, fast 5 Milliarden Aufrufe innerhalb eines Jahres. 
+
+--
+
+**Diverse**
+
+[Information is Beautiful Awards](https://www.informationisbeautifulawards.com/)
+
+Ausgezeichnete Visualisierungsprojekte aus aller Welt
+
+[Best of Visualisation Web 2017](https://visualisingdata.com/2017/10/best-visualisation-web-august-2017/)
+
+Eine nicht mehr ganz aktuelle aber dennoch interessante Sammlung von Datenvisualisierungen im Web (by Andy Kirk).
+
