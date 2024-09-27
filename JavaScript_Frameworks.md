@@ -113,7 +113,7 @@ JavaScript framework play a big part in modern software development. They can he
 
   Below is an illustration from the Vue documentation.
 
-  ![Vue's component model](https://vuejs.org/assets/components.7fbb3771.png)
+  ![Vue's component model](assets/vue_components.png)
 
 - **Virtual DOM**: Some frameworks (Vue and React, not Angular) have a virtual DOM that is kept in memory. It links the declarative representation of the UI and updates the real DOM when necessary. To do so efficiently, algorithms have been developed to detect changes between two versions of virtual DOM ([for example React's reconciliation](https://reactjs.org/docs/reconciliation.html)).
 - **Routing**: Support for client-side routing is integrated into the framework or offered as an add-on.
@@ -160,7 +160,7 @@ Remember that you can write websites without a JavaScript framework and not ever
 # Your task
 - Work through the Vue tutorial (or the framework of your choice). You can choose from:
   - [Vue Master Video](https://www.vuemastery.com/courses/intro-to-vue-3/intro-to-vue3)
-  - [Text based, offical](https://vuejs.org/tutorial/#step-1)
+  - **recommended** [Text based, offical](https://vuejs.org/tutorial/#step-1)
   - [Text based, MDN](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks#vue_tutorials)
 
 - Create a simple application that displays the commutes of your team. You can find a sample solution [here](https://github.com/digitalideation/studio_webmobile1_2023/tree/main/vue-solution).
