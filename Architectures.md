@@ -1,4 +1,3 @@
-@todo referenzarchitekturen
 # Architecture
 
 ## Reference architectures
