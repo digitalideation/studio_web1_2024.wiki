@@ -1,6 +1,5 @@
 Während der Planung und Konzeption von Projekten zahlt es sich aus, sich frühzeitig über die Abläufe und das Projektmanagement zu machen, Rollen zu definieren und diese innerhalb des Projektteams zu verteilen. Modelle dafür gibt es zahlreiche. Welche Methode für welches Vorhaben geeignet ist, hängt in der Regel von der Natur des Projekts und verschiedenen Faktoren ab. Zum Beispiel:
 - Strategische Zielausrichtung und Unternehmenswerte
-- Schlüssel-Geschäftsfaktoren (bspw. Preisstrategien)
 - Stakeholder-Anforderungen
 - Projektrisiken
 - Projektgröße
