@@ -87,5 +87,5 @@ Die [Methode des kritischen Pfades (Engl. critical path method, CPM)](https://as
 - [What is Agile Project Management?](https://www.forbes.com/advisor/business/what-is-agile-project-management/) (Forbes Advisor, Lee Davis, Mai 2024)
 - [Die 6 besten Methoden für die Softwareentwicklung](https://blog.planview.com/de/top-6-software-development-methodologies/) (PlanView Blog, Brook Appelbaum, März 2015
 - [Die 10 meistgenutzten Projektmanagement-Methoden im Überblick](https://zenkit.com/de/blog/10-meistgenutzte-projektmanagement-methoden-im-ueberblick/) (Zenkit Blog, Januar 2024)
-- [StudySmarterApp – Kanban-Verfahren](https://app.studysmarter.de/studyset/9700807/summary/62247949)(setzt Registrierung voraus)
-- [Was ist Projektmanagement? Alles Wichtige im Überblick](https://asana.com/de/resources/benefits-project-management)(Julia Martins, Asana, Februar 2024)
+- [StudySmarterApp – Kanban-Verfahren](https://app.studysmarter.de/studyset/9700807/summary/62247949) (setzt Registrierung voraus)
+- [Was ist Projektmanagement? Alles Wichtige im Überblick](https://asana.com/de/resources/benefits-project-management) (Julia Martins, Asana, Februar 2024)
