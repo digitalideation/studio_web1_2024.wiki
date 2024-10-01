@@ -76,9 +76,16 @@ Kanban soll dabei helfen, die Zusammenarbeit von Teams zu verbessern, indem Arbe
 - **Feedback** ist ein notwendiger Bestandteil von Arbeitsabläufen und eine Voraussetzung für deren Verbesserung, weshalb regelmäßige Besprechungen des Kanban-Boards notwendig sind.
 - Im Rahmen der Kanban-Methode sollte eine **kontinuierliche Verbesserung** (genannt Kaizen, aus dem Japanischen für «Gute Verbesserung») anzustreben.
 
+## PRINCE2
+PRINCE2 steht für PRojects IN Controlled Environments (Projekte in kontrollierten Umgebungen). In der [PRINCE2-Projektmanagementmethode](https://asana.com/de/uses/prince2) werden Projekte in sieben Prozesse aufgeteilt: Lenken eines Projekts, Starten eines Projekts, Initiieren eines Projekts, Managen des Phasenübergangs, Steuern einer Phase, Managen der Produktlieferung sowie das Abschließen eines Projekts.
+
+## CPM / PERT
+Die [Methode des kritischen Pfades (Engl. critical path method, CPM)](https://asana.com/de/resources/critical-path-method) und die [Program Evaluation and Review Technique (PERT)](https://asana.com/de/resources/pert-chart) wurden in den 1950er Jahren als erste Projektmanagement Methoden entwickelt. [CPM](https://de.wikipedia.org/wiki/Methode_des_kritischen_Pfades) bietet einen Algorithmus, um den kritischen Pfad, also die wichtigsten Vorgänge, zwischen komplexen, verknüpften Aufgaben mit definierten Zeitrahmen abzubilden. Mit CPM können Teams den längsten Abschnitt voneinander abhängiger Vorgänge und damit die Mindestdauer des Projektes bestimmen. [PERT](https://de.wikipedia.org/wiki/Program_evaluation_and_review_technique) hilft Teams, den kritischen Pfad zu bestimmen, wenn Zeitplan und Zeitrahmen unbekannt sind. In PERT identifizieren Projektmanager alle Aufgaben, die erledigt werden müssen (nicht nur den kritischen Pfad), um die Mindestdauer bis zum Abschluss des Projekts zu bestimmen.
+
 ## Quellen
 - [Agile Softwareentwicklung](https://de.wikipedia.org/wiki/Agile_Softwareentwicklung) (Wikipedia, Juli 2024)
 - [What is Agile Project Management?](https://www.forbes.com/advisor/business/what-is-agile-project-management/) (Forbes Advisor, Lee Davis, Mai 2024)
 - [Die 6 besten Methoden für die Softwareentwicklung](https://blog.planview.com/de/top-6-software-development-methodologies/) (PlanView Blog, Brook Appelbaum, März 2015
 - [Die 10 meistgenutzten Projektmanagement-Methoden im Überblick](https://zenkit.com/de/blog/10-meistgenutzte-projektmanagement-methoden-im-ueberblick/) (Zenkit Blog, Januar 2024)
 - [StudySmarterApp – Kanban-Verfahren](https://app.studysmarter.de/studyset/9700807/summary/62247949)(setzt Registrierung voraus)
+- [Was ist Projektmanagement? Alles Wichtige im Überblick](https://asana.com/de/resources/benefits-project-management)(Julia Martins, Asana, Februar 2024)
