@@ -2,7 +2,6 @@
 ## Exercise
 Write at least five characteristics of good code on posts it. We will collect them in the class.
 
-![collection of post-its about clean code](assets/clean_code.jpg)
 
 ## Reading
 Have a look at the [clean code principles for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript) by Ryan McDermott. Pick one that we have not collected in the class and that you find important. Explain it to the class and why you find it important. Do you find one that you disagree with? If yes, present it and explain why.
@@ -55,7 +54,7 @@ Image Credit: [Geek and poke](https://geek-and-poke.com/)
 
 
 ## Your task
-From now on, follow the feature branch workflow and have all merges into master reviewed by someone else. Make sure that the reviews are balanced across the class. Each student from focus I has to hand in two code reviews that they performed at the end of this block.
+From now on, follow the feature branch workflow and have all merges into the main branch reviewed by someone else. Make sure that the reviews are balanced across the class. Each student from focus I has to hand in two code reviews that they performed at the end of this block.
 
 ## Resources
 1. [Clean code for JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
