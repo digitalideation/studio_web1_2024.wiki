@@ -19,12 +19,12 @@ If your code is not behaving as expected, your mental model and the actual state
 
 -  **Inspect the console for error messages** (on the server, in the browser). Do you understand what the message is telling you? Not all error messages are helpful. Often googling them can help or asking someone more experienced. Can you tell what part of the code is producing the error message? The browser console will show you the line number, where it is produced. You can click on it, to navigate to the code.
   
-    ![Console](resources/console.png)
+    ![Console](assets/console.png)
 
   
 -  **Check for compiler errors**: Some syntax errors are caught by the Vue compiler. In that case you will get an output in your terminal and in the browser, if you're using the dev server. Note in the example below, the problem is on line 16 ("." instead of ";"), but the compiler detects it on line 17. If you get an error from the Vue compiler, it is almost always a syntax error. Check your code carefully, especially around the lines that the compiler prints out.
   
-    ![Syntax error in Vue](resources/vue_syntax.png)
+    ![Syntax error in Vue](assets/vue_syntax.png)
 
 - **Use the debugger**: With the help of the debugger, you can inspect the code at specific points. You can set **breakpoints**, **step through the code** line by line and **observe variables**. You can do this both on the front-end in the browser and on the back-end in VS Code. This technique is particularly helpful for logical problems, type problems or undefined variables. 
 
@@ -38,7 +38,7 @@ If your code is not behaving as expected, your mental model and the actual state
 - **Ask AI for help**: Copy your problem into a tool like ChatGPT. Treat the answer with caution and don't just copy paste it. Does it help you understand the problem?
 
 # Debug tools (in the browser and the back end)
-![Debug View in Chrome](resources/debugging.jpg)
+![Debug View in Chrome](assets/debugging.jpg)
 - Debugger
   - Breakpoint
   - Stepping into functions and out of functions
