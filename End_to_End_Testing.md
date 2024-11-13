@@ -4,8 +4,7 @@
 ## Your task
 - Install Cypress locally `npm install cypress --save-dev`
 - Write at least two end-to-end tests
-- You may want to run your server on a fixed port. For Vite use `vite -- --port 8080`.
-- Configure your setup to generate a report (for example using mochawesome)
+- Configure your setup to generate a report (for example using junit)
 - Optionally set up CI in with Github actions
 
 You are free to use another end-to-end testing framework, if that's what you prefer.
