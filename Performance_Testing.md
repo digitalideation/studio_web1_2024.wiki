@@ -8,7 +8,7 @@ You can use the built in tools in the browser to find issues, such as long runni
 ![Screenshot from Performance tag in Chrome](assets/performance.png)
 
 # Your tasks
-- Run a performance test with [https://pagespeed.web.dev]([PageSpeed](https://pagespeed.web.dev)) or the Chrome dev tools and document the results. To get realistic load times, use a deployed version of your app, if you have one.
+- Run a performance test with [PageSpeed](https://pagespeed.web.dev) or the Chrome dev tools and document the results. To get realistic load times, use a deployed version of your app, if you have one.
 - Analyse the result. Is your web app fast enough? If not, use the tooling to find causes and decide on measures.
   - Run another performance test and document the new results.
   - Analyse the differences. Did your measures have any impact?
