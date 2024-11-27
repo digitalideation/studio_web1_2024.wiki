@@ -70,17 +70,17 @@ Obwohl animierte Inhalte die UX einer Webanwendung effektiv aufwerten können, s
 
 **Optionale Animationen** <br>
 Wenn Animationen durch Interaktionen ausgelöst werden, sollten sie wenn möglich optional sein.
-Die Media Querry «prefers-reduced-motion» kann verwendet werden, um Animationen entsprechend abzuschwächen oder auszuschalten.
+Die Media Querry «prefers-reduced-motion» kann verwendet werden, um Animationen entsprechend abzuschwächen oder auszuschalten. Das Mozilla Developer Network liefert dazu [Eine Ressourcen-Seite](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) an.
 
 **Vorsicht bei Lichteffekten** <br>
 Blitzende und blinkende Animationen können bei Personen mit Empfindlichkeit auf Licht- und/oder Blitz-Effekten Probleme verursachen.
-Die WCAG schreibt vor, dass diese maximal oder weniger als 3 Blitzen pro Sekunde auftreten sollten.
+[Die WCAG empfiehlt](https://www.boia.org/wcag2/cp/2.3.1), dass maximal oder weniger als 3 Blitze pro Sekunde auftreten sollten.
 
 **Kontrolle für User** <br>
 Für Animationen und Bewegungen, die länger als 5 Sekunden dauern, sollten Controls für Play/Pause/Stop bereitgestellt werden.
 
 **Umsichtiger Einsatz von animierten Inhalten** <br>
-Grundsätzlich gilt, dass Animationen bedacht und gezielt eingesetzt werden sollten. Es kann auch zuviel sein und die user verwirren bzw. den Fluss der Informationsaufnahme beeinträchtigen.
+Grundsätzlich gilt, dass Animationen bedacht und gezielt eingesetzt werden sollten. Es kann auch zuviel sein und die User:innen verwirren bzw. den Fluss der Informationsaufnahme beeinträchtigen.
 
 ## Präsentation
 - [Google Präsentation zum Thema](https://docs.google.com/presentation/d/1DG2wwGuOFIeOhfvwQC5J5y_k5Mo3o0HQJR3EZUa0fzg/edit?usp=sharing)
