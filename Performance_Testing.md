@@ -1,6 +1,6 @@
 # Performance Measuring
 [Monitor live Core Web Vitals in Chrome DevTools](https://www.youtube.com/watch?v=M5oe010pYbA)
-TODO watch this
+
 
 # Performance Debugging
 You can use the built in tools in the browser to find issues, such as long running JavaScript functions. Note that debugging can be harder for apps built with JavaScript frameworks that include a compile step.
