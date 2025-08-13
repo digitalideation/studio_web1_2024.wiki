@@ -9,7 +9,6 @@
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Web%E2%80%90Typografie">Design Vertiefung 2/4: Webtypografie</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Usability,-Accessibility-&-UX">Design Vertiefung 3/4: UX, Usability, Accessibility</a></li>
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/Motion-Design">Design Vertiefung 4/4: Dynamic & Motion Design</a></li>
-  <li><a href="#">Design Optimizations: Vue Code Structure for Designers</a></li>
   <br/><br/>
   Informatik-Inhalte
   <li><a href="https://github.com/digitalideation/studio_web1_2024/wiki/APIs">APIs</a></li>
