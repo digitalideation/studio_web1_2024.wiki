@@ -11,7 +11,7 @@ Responsive Design im Zusammenhang mit der Gestaltung von Inhalten im Webkontext 
 
 --
 
-![be-water-my-friend](https://github.com/user-attachments/assets/8d2b16db-0bfa-44bc-aebc-9bc6d6980995)
+<a href="https://youtube.com/shorts/nAs9h0hEWdc?si=N8XWyuRZ0N6S_DnX"><img src="https://github.com/user-attachments/assets/8d2b16db-0bfa-44bc-aebc-9bc6d6980995"></img></a>
 
 
 ## Warum?
